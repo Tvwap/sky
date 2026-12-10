@@ -64,7 +64,7 @@
       "2": 0
     },
     "Gujrati-Movies": {
-      "1": 2017,
+      "1": 945,
       "2": 0
     },
     "Bangladeshi-Movies": {
@@ -72,22 +72,23 @@
       "2": 0
     },
     "Pakistani-Movies": {
-      "1": 2017,
+      "1": 185,
       "2": 0
     },
     "Regional-Movies": {
-      "1": 2017,
+      "1": 229,
       "2": 0
     },
     "Korean-and-China-Movies": {
-      "1": 0
+      "1": 309,
+      "2":
     },
     "WWE-TV-Shows": {
       "1": 2017,
       "2": 0
     },
     "TV-Serial-Episodes": {
-      "1": 2017,
+      "1": 7975,
       "2": 0
     }
   }
