@@ -2,75 +2,86 @@
   "url": "https://new6.skymovieshd.clinic",
   "categories": {
     "Bollywood-Movies": {
-      "1": 250,
-      "2": 250,
-      "3": 250,
-      "4": 0
+      "1": 2017,
+      "2": 0
     },
     "South-Indian-Hindi-Dubbed-Movies": {
-      "1": 200,
-      "2": 200,
-      "3": 0
+      "1": 2017,
+      "2": 0
     },
     "Hollywood-Hindi-Dubbed-Movies": {
-      "1": 250,
+      "1": 2017,
       "2": 0
     },
     "Hollywood-English-Movies": {
-      "1": 250,
+      "1": 2017,
       "2": 0
     },
     "All-Web-Series": {
-      "1": 200,
+      "1": 2017,
       "2": 0
     },
     "Hot-Short-Film": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Bengali-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Punjabi-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Bhojpuri-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Tamil-Movies": {
-      "1": 0
-    },
+      "1": 2017,
+      "2": 0
     "Telugu-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Marathi-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Kannada-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Malayalam-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Gujrati-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Bangladeshi-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Pakistani-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Regional-Movies": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "Korean-and-China-Movies": {
       "1": 0
     },
     "WWE-TV-Shows": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     },
     "TV-Serial-Episodes": {
-      "1": 0
+      "1": 2017,
+      "2": 0
     }
   }
 }
